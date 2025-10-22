@@ -4,11 +4,13 @@ A template for creating a JAM service.
 
 ## How to use
 
-```
-cargo install jade
+```bash
 cd service-template
-jade build
+cargo build
+cargo test
 ```
+
+see `target/jam/my-service.jam` for the built jam service.
 
 ## LICENSE
 

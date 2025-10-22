@@ -1,6 +1,6 @@
 [package]
 name = "stoken"
-version = "0.0.13"
+version = "0.0.15-pre.1"
 edition = "2024"
 authors = ["SpaceJam <hello@spacejam.xyz>"]
 license = "MIT"
@@ -8,11 +8,11 @@ homepage = "https://spacejam.app"
 repository = "https://github.com/spacejamapp/service-template"
 
 [dependencies]
-jade = { version = "0.0.13", features = ["logging"] }
+jade = { version = "0.0.15-pre.1", features = ["logging"] }
 serde = { version = "1.0.215", features = ["derive"], default-features = false }
 
 [build-dependencies]
-jade = "0.0.13"
+jade = "0.0.15-pre.1"
 
 [features]
 default = []
